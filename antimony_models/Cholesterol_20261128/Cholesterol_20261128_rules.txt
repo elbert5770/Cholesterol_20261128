@@ -1,0 +1,7 @@
+k_A := PR / M_A
+k_AB := k_AA - k_A
+r_AB := k_AB * M_A
+S_B := PR - S_A
+r_BA := r_AB + S_B
+k_BA := k_BB
+M_B := r_BA / k_BB

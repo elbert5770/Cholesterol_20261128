@@ -1,0 +1,18 @@
+# Windows .venv for RoadRunner (simulation / optimization / plotting).
+# Same pins as the Elbert_Esguerra_20261031 repo (latest releases as of 2026-11-06,
+# resolved cleanly on Python 3.12). AMICI is not used here (WSL-only; see PyAntiGen docs/BACKENDS.md).
+tellurium==2.2.13.1
+libroadrunner==2.11.0
+antimony==3.3.0
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.1
+matplotlib==3.11.2
+numdifftools==0.11.2
+openpyxl==3.1.5
+pypesto==0.8.0
+SALib==1.6.0
+pytest==9.2.0
+# tellurium.visualization imports six but recent tellurium no longer declares it
+six==1.17.0
+# PyAntiGen is not listed: setup/install_windows.ps1 installs it editable from ../PyAntiGen.

@@ -1,0 +1,16 @@
+compartment PoolA := V_PoolA
+compartment PoolB := V_PoolB
+
+substanceOnly species Chol_14C_PoolA in PoolA
+substanceOnly species Chol_14C_PoolB in PoolB
+substanceOnly species Chol_PoolA in PoolA
+substanceOnly species Chol_PoolB in PoolB
+
+Exchange_Chol_PoolA_PoolB : Chol_PoolA -> Chol_PoolB; k_AB * (Chol_PoolA/V_PoolA) * V_PoolA
+Exchange_Chol_PoolB_PoolA : Chol_PoolB -> Chol_PoolA; k_BA * (Chol_PoolB/V_PoolB) * V_PoolB
+Excretion_Chol_PoolA : Chol_PoolA ->; k_A * (Chol_PoolA/V_PoolA) * V_PoolA
+Synthesis_Chol_PoolA : -> Chol_PoolA; S_A
+Synthesis_Chol_PoolB : -> Chol_PoolB; S_B
+Exchange_Chol_14C_PoolA_PoolB : Chol_14C_PoolA -> Chol_14C_PoolB; k_AB * (Chol_14C_PoolA/V_PoolA) * V_PoolA
+Exchange_Chol_14C_PoolB_PoolA : Chol_14C_PoolB -> Chol_14C_PoolA; k_BA * (Chol_14C_PoolB/V_PoolB) * V_PoolB
+Excretion_Chol_14C_PoolA : Chol_14C_PoolA ->; k_A * (Chol_14C_PoolA/V_PoolA) * V_PoolA

@@ -1,0 +1,18 @@
+// ---- Observables -----------------------------------------------------------
+// Specific activity (cpm/mg): tracer cpm / (1000 mg/g * unlabeled mass in g). The tracer's own mass is negligible.
+// Plasma cholesterol is mixed with the rest of pool A, so plasma SA = pool A SA (paper, Fig. 1).
+SA_PoolA := Chol_14C_PoolA / (1000 * Chol_PoolA)
+SA_PoolB := Chol_14C_PoolB / (1000 * Chol_PoolB)
+predicted_SA := SA_PoolA
+
+// ---- Distribution of pool A: plasma vs. everything else in pool A --------------
+// Plasma cholesterol mass (paper's M_AP): W kg * 40 ml/kg * C mg/100 ml, converted to g
+M_AP := Weight_kg * Plasma_ml_per_kg * C_plasma / 100000
+M_AX := M_A - M_AP
+
+// ---- Totals and clearance -----------------------------------------------------
+Chol_Exchangeable := Chol_PoolA + Chol_PoolB
+// Metabolic clearance rate: volume of plasma cleared per day = PR / plasma concentration (ml/day)
+MCR_ml_day := PR * 100000 / C_plasma
+// Metabolic clearance fraction: fraction of plasma volume cleared per day
+MCF := MCR_ml_day / (Weight_kg * Plasma_ml_per_kg)

@@ -1,0 +1,10 @@
+#!/bin/bash
+# Run Python inside the AMICI venv with a clean PATH and PyAntiGen on PYTHONPATH.
+# Copy of PyAntiGenv2_Examples/.../Checks/wsl/amici-py (AMICI_WSL_README.md, step 5).
+# Usage (in WSL): PYANTIGEN_SRC=/mnt/c/Users/elber/Documents/git/PyAntiGen bash setup/amici-py script.py
+set -e
+: "${PYANTIGEN_SRC:?set PYANTIGEN_SRC to the PyAntiGen checkout}"
+VENV="${AMICI_VENV:-/opt/venv}"
+export PATH="$VENV/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+export PYTHONPATH="$PYANTIGEN_SRC${PYTHONPATH:+:$PYTHONPATH}"
+exec "$VENV/bin/python" "$@"

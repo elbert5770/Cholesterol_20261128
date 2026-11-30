@@ -1,0 +1,5 @@
+Species,InitialCondition,Units,Comment
+Chol_PoolA,M_A,g,Pool A is at steady state
+Chol_PoolB,M_B,g,Pool B is at steady state: M_B = r_BA / k_BB (a rule in Cholesterol_20261128_rules.txt)
+Chol_14C_PoolA,Dose_cpm,cpm,Tracer injected intravenously into pool A at t = 0 and mixed instantly
+Chol_14C_PoolB,0,cpm,No tracer in pool B at t = 0

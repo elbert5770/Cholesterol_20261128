@@ -1,0 +1,12 @@
+Parameter,Value,Units,Comment
+k_AA,0.1053,1/day,Total fractional removal rate from pool A (excretion + transfer to B); paper's -k_AA. Default = mean of Table I
+k_BB,0.0437,1/day,Fractional removal rate from pool B (= transfer to A since k_B = 0); paper's -k_BB. Default = mean of Table I
+M_A,26.1,g,Size of pool A (plasma + liver + erythrocytes + part of viscera). Default = mean of Table I
+PR,1.228,g/day,Production rate = total turnover = excretion rate. Default = mean of Table I
+S_A,0.714,g/day,Synthesis + absorption into pool A (S_B = PR - S_A into pool B). Not identifiable from tracer data; default (PR+0.2)/2 = paper's mean of the two bounds on M_B
+V_PoolA,1,L,Nominal pool volume (amounts are masses; every rate law is 1st or 0th order in mass so V cancels)
+V_PoolB,1,L,Nominal pool volume (see V_PoolA)
+Dose_cpm,6e7,cpm,Injected cholesterol-4-14C. Not reported in the paper; chosen so SA(0) is ~2300 cpm/mg as in Fig 1
+Weight_kg,72.0,kg,Body weight (plasma volume = 40 ml/kg). Default = mean of Table I
+Plasma_ml_per_kg,40,ml/kg,Plasma volume per kg body weight assumed by the paper
+C_plasma,291,mg/100 ml,Serum total cholesterol concentration. Default = mean of Table I
