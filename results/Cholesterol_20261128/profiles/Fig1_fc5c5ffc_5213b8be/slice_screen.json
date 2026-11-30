@@ -1,0 +1,327 @@
+{
+ "threshold": 1.9207,
+ "anchor": -59.57402846319645,
+ "res_x": [
+  -1.0589016121377617,
+  -1.3400870841588226,
+  1.4672651616178678,
+  -0.08883140654370285
+ ],
+ "param_names": [
+  "k_AA",
+  "k_BB",
+  "M_A",
+  "PR"
+ ],
+ "span_decades": 3.0,
+ "min_reach_decades": 1.0,
+ "window_hi": null,
+ "n_evaluations": 18,
+ "n_candidates": 48,
+ "parameters": {
+  "k_AA": {
+   "lower": {
+    "state": "crossed",
+    "inner_bracket": 0.08471924928136532,
+    "max_dnll": 3.219376046199507,
+    "reach": 0.08219886286719653,
+    "reach_decades": 0.026232578277390672,
+    "dnll_at_reach": 3.219376046199507,
+    "bound": -2.0,
+    "walked_past_bound": false,
+    "box_too_narrow": false,
+    "non_monotone": false,
+    "points": [
+     {
+      "x": -1.072017901276457,
+      "x_linear": 0.08471924928136532,
+      "nll": -58.60474726216416,
+      "dnll": 0.9692812010322882
+     },
+     {
+      "x": -1.0851341904151524,
+      "x_linear": 0.08219886286719653,
+      "nll": -56.35465241699694,
+      "dnll": 3.219376046199507
+     }
+    ],
+    "is_log": true,
+    "stopped_early": true,
+    "crossing": {
+     "x": -1.0851341904151524,
+     "x_linear": 0.08219886286719653,
+     "dnll": 3.219376046199507,
+     "decades": 0.026232578277390672,
+     "in_window": false
+    }
+   },
+   "upper": {
+    "state": "crossed",
+    "inner_bracket": 0.08999423239461825,
+    "max_dnll": 3.395121738886573,
+    "reach": 0.0927536408921227,
+    "reach_decades": 0.026232578277390672,
+    "dnll_at_reach": 3.395121738886573,
+    "bound": 0.0,
+    "walked_past_bound": false,
+    "box_too_narrow": false,
+    "non_monotone": false,
+    "points": [
+     {
+      "x": -1.0457853229990663,
+      "x_linear": 0.08999423239461825,
+      "nll": -58.57510177324994,
+      "dnll": 0.9989266899465079
+     },
+     {
+      "x": -1.032669033860371,
+      "x_linear": 0.0927536408921227,
+      "nll": -56.178906724309876,
+      "dnll": 3.395121738886573
+     }
+    ],
+    "is_log": true,
+    "stopped_early": true,
+    "crossing": {
+     "x": -1.032669033860371,
+     "x_linear": 0.0927536408921227,
+     "dnll": 3.395121738886573,
+     "decades": 0.026232578277390672,
+     "in_window": false
+    }
+   }
+  },
+  "k_BB": {
+   "lower": {
+    "state": "crossed",
+    "inner_bracket": 0.04375414475079108,
+    "max_dnll": 4.084083590049374,
+    "reach": 0.04189145864824151,
+    "reach_decades": 0.03778743321083988,
+    "dnll_at_reach": 4.084083590049374,
+    "bound": -3.0,
+    "walked_past_bound": false,
+    "box_too_narrow": false,
+    "non_monotone": false,
+    "points": [
+     {
+      "x": -1.3589808007642425,
+      "x_linear": 0.04375414475079108,
+      "nll": -58.34051468847596,
+      "dnll": 1.2335137747204854
+     },
+     {
+      "x": -1.3778745173696625,
+      "x_linear": 0.04189145864824151,
+      "nll": -55.489944873147074,
+      "dnll": 4.084083590049374
+     }
+    ],
+    "is_log": true,
+    "stopped_early": true,
+    "crossing": {
+     "x": -1.3778745173696625,
+     "x_linear": 0.04189145864824151,
+     "dnll": 4.084083590049374,
+     "decades": 0.03778743321083988,
+     "in_window": false
+    }
+   },
+   "upper": {
+    "state": "crossed",
+    "inner_bracket": 0.047731670334527285,
+    "max_dnll": 3.757655083041179,
+    "reach": 0.049854038995169124,
+    "reach_decades": 0.03778743321083988,
+    "dnll_at_reach": 3.757655083041179,
+    "bound": -0.3010299956639812,
+    "walked_past_bound": false,
+    "box_too_narrow": false,
+    "non_monotone": false,
+    "points": [
+     {
+      "x": -1.3211933675534027,
+      "x_linear": 0.047731670334527285,
+      "nll": -58.398508717269635,
+      "dnll": 1.1755197459268132
+     },
+     {
+      "x": -1.3022996509479827,
+      "x_linear": 0.049854038995169124,
+      "nll": -55.81637338015527,
+      "dnll": 3.757655083041179
+     }
+    ],
+    "is_log": true,
+    "stopped_early": true,
+    "crossing": {
+     "x": -1.3022996509479827,
+     "x_linear": 0.049854038995169124,
+     "dnll": 3.757655083041179,
+     "decades": 0.03778743321083988,
+     "in_window": false
+    }
+   }
+  },
+  "M_A": {
+   "lower": {
+    "state": "crossed",
+    "inner_bracket": 28.561239395000037,
+    "max_dnll": 4.94317984088989,
+    "reach": 27.815632333606672,
+    "reach_decades": 0.022976224399276823,
+    "dnll_at_reach": 4.94317984088989,
+    "bound": 0.6989700043360189,
+    "walked_past_bound": false,
+    "box_too_narrow": false,
+    "non_monotone": false,
+    "points": [
+     {
+      "x": 1.4615211055180486,
+      "x_linear": 28.941504614046433,
+      "nll": -59.132659953563184,
+      "dnll": 0.44136850963326424
+     },
+     {
+      "x": 1.4557770494182294,
+      "x_linear": 28.561239395000037,
+      "nll": -57.961655632596184,
+      "dnll": 1.6123728306002647
+     },
+     {
+      "x": 1.444288937218591,
+      "x_linear": 27.815632333606672,
+      "nll": -54.63084862230656,
+      "dnll": 4.94317984088989
+     }
+    ],
+    "is_log": true,
+    "stopped_early": true,
+    "crossing": {
+     "x": 1.444288937218591,
+     "x_linear": 27.815632333606672,
+     "dnll": 4.94317984088989,
+     "decades": 0.022976224399276823,
+     "in_window": false
+    }
+   },
+   "upper": {
+    "state": "crossed",
+    "inner_bracket": 30.112947973966243,
+    "max_dnll": 5.081914381471151,
+    "reach": 30.920135327447092,
+    "reach_decades": 0.022976224399276823,
+    "dnll_at_reach": 5.081914381471151,
+    "bound": 2.0,
+    "walked_past_bound": false,
+    "box_too_narrow": false,
+    "non_monotone": false,
+    "points": [
+     {
+      "x": 1.473009217717687,
+      "x_linear": 29.717291047688285,
+      "nll": -59.128816886895834,
+      "dnll": 0.4452115763006148
+     },
+     {
+      "x": 1.4787532738175062,
+      "x_linear": 30.112947973966243,
+      "nll": -57.93392279185676,
+      "dnll": 1.6401056713396898
+     },
+     {
+      "x": 1.4902413860171446,
+      "x_linear": 30.920135327447092,
+      "nll": -54.4921140817253,
+      "dnll": 5.081914381471151
+     }
+    ],
+    "is_log": true,
+    "stopped_early": true,
+    "crossing": {
+     "x": 1.4902413860171446,
+     "x_linear": 30.920135327447092,
+     "dnll": 5.081914381471151,
+     "decades": 0.022976224399276823,
+     "in_window": false
+    }
+   }
+  },
+  "PR": {
+   "lower": {
+    "state": "crossed",
+    "inner_bracket": 0.8020498773855365,
+    "max_dnll": 2.0221135528594942,
+    "reach": 0.7892855647614349,
+    "reach_decades": 0.013934433387257167,
+    "dnll_at_reach": 2.0221135528594942,
+    "bound": -1.0,
+    "walked_past_bound": false,
+    "box_too_narrow": false,
+    "non_monotone": false,
+    "points": [
+     {
+      "x": -0.09579862323733143,
+      "x_linear": 0.8020498773855365,
+      "nll": -58.9996024552446,
+      "dnll": 0.5744260079518497
+     },
+     {
+      "x": -0.10276583993096002,
+      "x_linear": 0.7892855647614349,
+      "nll": -57.551914910336954,
+      "dnll": 2.0221135528594942
+     }
+    ],
+    "is_log": true,
+    "stopped_early": true,
+    "crossing": {
+     "x": -0.10276583993096002,
+     "x_linear": 0.7892855647614349,
+     "dnll": 2.0221135528594942,
+     "decades": 0.013934433387257167,
+     "in_window": false
+    }
+   },
+   "upper": {
+    "state": "crossed",
+    "inner_bracket": 0.8282011136579788,
+    "max_dnll": 2.16451913470204,
+    "reach": 0.8415947678717801,
+    "reach_decades": 0.013934433387257167,
+    "dnll_at_reach": 2.16451913470204,
+    "bound": 1.0,
+    "walked_past_bound": false,
+    "box_too_narrow": false,
+    "non_monotone": false,
+    "points": [
+     {
+      "x": -0.08186418985007426,
+      "x_linear": 0.8282011136579788,
+      "nll": -58.97942304285783,
+      "dnll": 0.5946054203386169
+     },
+     {
+      "x": -0.07489697315644568,
+      "x_linear": 0.8415947678717801,
+      "nll": -57.40950932849441,
+      "dnll": 2.16451913470204
+     }
+    ],
+    "is_log": true,
+    "stopped_early": true,
+    "crossing": {
+     "x": -0.07489697315644568,
+     "x_linear": 0.8415947678717801,
+     "dnll": 2.16451913470204,
+     "decades": 0.013934433387257167,
+     "in_window": false
+    }
+   }
+  }
+ },
+ "n_open": 0,
+ "n_inconclusive": 0,
+ "n_crossed": 8,
+ "n_box_too_narrow": 0
+}

@@ -1,0 +1,62 @@
+==============================================================================
+PROFILE LIKELIHOOD SUMMARY - Cholesterol_20261128  [Fig1_Fig1]
+generated 2026-11-28 13:55:34
+==============================================================================
+
+Threshold          dNLL = 1.9207  (chi2(df=1, p=0.95) / 2)
+Profile points     152 total, 0 hit the optimizer cap, 0 unknown
+Warm continuation  66 of 152 point(s) improved, 0.0001434 nats recovered
+Anchor             the fit sits at the profile minimum
+
+------------------------------------------------------------------------------
+PARAMETERS
+------------------------------------------------------------------------------
+
+k_AA
+    optimum          0.0873169
+    profile 95% CI   [0.0742698, 0.103486]      status: ok
+    as a factor      [0.8506x, 1.185x] of the optimum (spans 1.393x)
+    lower side       crossed the threshold; walked to 0.0685754, highest dNLL 3.798
+    upper side       crossed the threshold; walked to 0.112725, highest dNLL 3.704
+    Wald SE          0.00527418      Wald 95% CI [0.0775682, 0.0982909]
+    points           38
+
+k_BB
+    optimum          0.0456997
+    profile 95% CI   [0.0350755, 0.0576089]      status: ok
+    as a factor      [0.7675x, 1.261x] of the optimum (spans 1.642x)
+    lower side       crossed the threshold; walked to 0.0308268, highest dNLL 3.464
+    upper side       crossed the threshold; walked to 0.0647236, highest dNLL 3.897
+    Wald SE          0.00397627      Wald 95% CI [0.0385346, 0.054197]
+    points           38
+
+M_A
+    optimum          29.3268
+    profile 95% CI   [27.4599, 31.2357]      status: ok
+    as a factor      [0.9363x, 1.065x] of the optimum (spans 1.138x)
+    lower side       crossed the threshold; walked to 26.3823, highest dNLL 4.097
+    upper side       crossed the threshold; walked to 32.6, highest dNLL 4.541
+    Wald SE          0.775764      Wald 95% CI [27.8451, 30.8874]
+    points           36
+
+PR
+    optimum          0.815021
+    profile 95% CI   [0.731602, 0.874358]      status: ok
+    as a factor      [0.8976x, 1.073x] of the optimum (spans 1.195x)
+    lower side       crossed the threshold; walked to 0.681702, highest dNLL 3.512
+    upper side       crossed the threshold; walked to 0.92663, highest dNLL 6.261
+    Wald SE          0.0261501      Wald 95% CI [0.765346, 0.86792]
+    points           40
+
+------------------------------------------------------------------------------
+IDENTIFIABILITY
+------------------------------------------------------------------------------
+    both bounds found          4 of 4
+
+------------------------------------------------------------------------------
+FIGURES
+------------------------------------------------------------------------------
+    Cholesterol_20261128_Fig1_Fig1_profile_likelihood_full_20261128_135534.png
+    Cholesterol_20261128_Fig1_Fig1_profile_likelihood_zoom_20261128_135534.png
+
+==============================================================================

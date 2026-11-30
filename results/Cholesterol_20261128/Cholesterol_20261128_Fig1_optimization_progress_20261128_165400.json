@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-28 16:54:01",
+    "model_name": "Cholesterol_20261128",
+    "experiment_id": "Fig1",
+    "method": "Nelder-Mead",
+    "success": false,
+    "message": "Optimization in progress",
+    "total_loss": -52.57402006701863,
+    "nll_proper": null,
+    "aic": null,
+    "bic": null,
+    "n_iterations": null,
+    "n_fevals": 238
+  },
+  "parameters": {
+    "k_AA": 0.08731691593342487,
+    "k_BB": 0.04569965440803625,
+    "M_A": 29.326832695905487,
+    "PR": 0.8150206142546007
+  }
+}

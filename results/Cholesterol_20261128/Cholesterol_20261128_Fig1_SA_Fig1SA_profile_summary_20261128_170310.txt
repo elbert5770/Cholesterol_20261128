@@ -1,0 +1,77 @@
+==============================================================================
+PROFILE LIKELIHOOD SUMMARY - Cholesterol_20261128  [Fig1_SA_Fig1SA]
+generated 2026-11-28 17:03:10
+==============================================================================
+
+Threshold          dNLL = 1.9207  (chi2(df=1, p=0.95) / 2)
+Profile points     91 total, 0 hit the optimizer cap, 0 unknown
+Anchor             the fit sits at the profile minimum
+
+------------------------------------------------------------------------------
+PARAMETERS
+------------------------------------------------------------------------------
+
+k_AA
+    optimum          0.0873162
+    profile 95% CI   [0.0750616, 0.102288]      status: ok
+    as a factor      [0.8597x, 1.171x] of the optimum (spans 1.363x)
+    lower side       crossed the threshold; walked to 0.065325, highest dNLL 7.365
+    upper side       crossed the threshold; walked to 0.116711, highest dNLL 6.237
+    Wald SE          0.0068955      Wald 95% CI [0.0747953, 0.101933]
+    points           17
+
+k_BB
+    optimum          0.0457005
+    profile 95% CI   [0.0357581, 0.0567589]      status: ok
+    as a factor      [0.7824x, 1.242x] of the optimum (spans 1.587x)
+    lower side       crossed the threshold; walked to 0.0297766, highest dNLL 5.17
+    upper side       crossed the threshold; walked to 0.0701401, highest dNLL 8.1
+    Wald SE          0.00532211      Wald 95% CI [0.0363741, 0.057418]
+    points           16
+
+M_A
+    optimum          29.3265
+    profile 95% CI   [27.5838, 31.106]      status: ok
+    as a factor      [0.9406x, 1.061x] of the optimum (spans 1.128x)
+    lower side       crossed the threshold; walked to 26.0583, highest dNLL 6.877
+    upper side       crossed the threshold; walked to 33.0046, highest dNLL 8.016
+    Wald SE          0.898726      Wald 95% CI [27.6169, 31.1419]
+    points           15
+
+PR
+    optimum          0.815041
+    profile 95% CI   [0.738354, 0.870869]      status: ok
+    as a factor      [0.9059x, 1.068x] of the optimum (spans 1.179x)
+    lower side       crossed the threshold; walked to 0.699952, highest dNLL 3.661
+    upper side       crossed the threshold; walked to 0.949053, highest dNLL 16.22
+    Wald SE          0.0327108      Wald 95% CI [0.753386, 0.881742]
+    points           16
+
+S_A
+    optimum          0.229754
+    profile 95% CI   [n/a, n/a]      status: flat
+    lower side       stopped at the parameter bound; walked to 2.29754e-05, highest dNLL 6.322e-05
+    upper side       stopped at the parameter bound; walked to 2297.54, highest dNLL 6.322e-05
+    Wald SE          none - the Hessian was singular in this direction
+    points           27
+    NOTE             the profile is flat: this parameter is structurally non-identifiable
+
+------------------------------------------------------------------------------
+IDENTIFIABILITY
+------------------------------------------------------------------------------
+    both bounds found          4 of 5
+    flat (non-identifiable)    1
+
+    Walked to the parameter's own bound without reaching the
+    threshold - not identifiable anywhere it is allowed to go.
+    Widen that bound only if wider values are physical:
+      S_A (lower)
+      S_A (upper)
+
+------------------------------------------------------------------------------
+FIGURES
+------------------------------------------------------------------------------
+    Cholesterol_20261128_Fig1_SA_Fig1SA_profile_likelihood_full_20261128_170310.png
+    Cholesterol_20261128_Fig1_SA_Fig1SA_profile_likelihood_zoom_20261128_170310.png
+
+==============================================================================

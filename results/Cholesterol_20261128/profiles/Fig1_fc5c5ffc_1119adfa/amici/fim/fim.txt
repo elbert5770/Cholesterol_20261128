@@ -1,0 +1,11 @@
+[fim] Fisher information F = J'J at the optimum (f -52.574020), optimizer space (per decade for log10)
+[fim] 4 parameter(s), rank 4; eigenvalues 321 .. 5.03e+04, condition 157 (scaled 93.5); 0 direction(s) below the 0.0001 relative eigenvalue (not identifiable)
+  parameter         value  se (opt. space)    cond. sd  95% Wald interval (parameter units)
+  k_AA      0.087317           0.0315     0.00901  [0.075745, 0.10066]
+  k_BB        0.0457          0.04651      0.0116  [0.037047, 0.056373]
+  M_A         29.327          0.01283     0.00601  [27.677, 31.075]
+  PR         0.81502          0.01653     0.00631  [0.75643, 0.87814]
+[fim] weakest direction 1: eigenvalue 321; k_BB +0.82, k_AA +0.50, PR +0.25, M_A -0.13
+[fim] weakest direction 2: eigenvalue 2.46e+03; k_AA +0.72, M_A -0.46, k_BB -0.41, PR -0.32
+[fim] weakest direction 3: eigenvalue 1.94e+04; PR -0.74, M_A +0.61, k_BB +0.21, k_AA +0.18
+[fim] a local lower bound on the uncertainty that ignores the bounds; not a profile interval.
